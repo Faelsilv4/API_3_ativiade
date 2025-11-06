@@ -1,0 +1,135 @@
+2025-11-05 20:38:14.296117-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Ficção Científica') [42102-224]
+2025-11-05 20:38:14.299684-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Fantasia') [42102-224]
+2025-11-05 20:38:14.302491-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Romance') [42102-224]
+2025-11-05 20:38:14.303979-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('História') [42102-224]
+2025-11-05 20:38:14.306059-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Biografia') [42102-224]
+2025-11-05 20:38:14.308626-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "AUTOR" not found; SQL statement:
+INSERT INTO autor (nome, nacionalidade) VALUES ('Isaac Asimov', 'Russo-Americano') [42102-224]
+2025-11-05 20:38:14.310807-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "AUTOR" not found; SQL statement:
+INSERT INTO autor (nome, nacionalidade) VALUES ('J.R.R. Tolkien', 'Britânico') [42102-224]
+2025-11-05 20:38:14.321620-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "AUTOR" not found; SQL statement:
+INSERT INTO autor (nome, nacionalidade) VALUES ('Jane Austen', 'Britânica') [42102-224]
+2025-11-05 20:38:14.324332-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "AUTOR" not found; SQL statement:
+INSERT INTO autor (nome, nacionalidade) VALUES ('Yuval Noah Harari', 'Israelense') [42102-224]
+2025-11-05 20:38:14.327388-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "AUTOR" not found; SQL statement:
+INSERT INTO autor (nome, nacionalidade) VALUES ('Walter Isaacson', 'Americano') [42102-224]
+2025-11-05 20:38:14.329225-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIVRO" not found; SQL statement:
+INSERT INTO livro (titulo, ano_publicacao, isbn, categoria_id) VALUES ('Fundação', 1951, '9788535902778', 1) [42102-224]
+2025-11-05 20:38:14.332338-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIVRO" not found; SQL statement:
+INSERT INTO livro (titulo, ano_publicacao, isbn, categoria_id) VALUES ('O Senhor dos Anéis', 1954, '9780544003415', 2) [42102-224]
+2025-11-05 20:38:14.336975-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIVRO" not found; SQL statement:
+INSERT INTO livro (titulo, ano_publicacao, isbn, categoria_id) VALUES ('Orgulho e Preconceito', 1813, '9780141439518', 3) [42102-224]
+2025-11-05 20:38:14.340849-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIVRO" not found; SQL statement:
+INSERT INTO livro (titulo, ano_publicacao, isbn, categoria_id) VALUES ('Sapiens: Uma Breve História da Humanidade', 2011, '9780062316097', 4) [42102-224]
+2025-11-05 20:38:14.345268-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIVRO" not found; SQL statement:
+INSERT INTO livro (titulo, ano_publicacao, isbn, categoria_id) VALUES ('Steve Jobs', 2011, '9781451648546', 5) [42102-224]
+2025-11-05 20:38:14.348773-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIVRO_AUTOR" not found; SQL statement:
+INSERT INTO livro_autor (livro_id, autor_id) VALUES (1, 1); -- Fundação, Isaac Asimov [42102-224]
+2025-11-05 20:38:14.352200-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIVRO_AUTOR" not found; SQL statement:
+INSERT INTO livro_autor (livro_id, autor_id) VALUES (2, 2); -- O Senhor dos Anéis, J.R.R. Tolkien [42102-224]
+2025-11-05 20:38:14.355247-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIVRO_AUTOR" not found; SQL statement:
+INSERT INTO livro_autor (livro_id, autor_id) VALUES (3, 3); -- Orgulho e Preconceito, Jane Austen [42102-224]
+2025-11-05 20:38:14.372972-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIVRO_AUTOR" not found; SQL statement:
+INSERT INTO livro_autor (livro_id, autor_id) VALUES (4, 4); -- Sapiens, Yuval Noah Harari [42102-224]
+2025-11-05 20:38:14.375740-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "LIVRO_AUTOR" not found; SQL statement:
+INSERT INTO livro_autor (livro_id, autor_id) VALUES (5, 5); -- Steve Jobs, Walter Isaacson [42102-224]
+2025-11-05 20:39:15.697327-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Ficção Científica') [42102-224]
+2025-11-05 20:39:15.700073-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Fantasia') [42102-224]
+2025-11-05 20:39:15.702210-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Romance') [42102-224]
+2025-11-05 20:39:15.704659-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('História') [42102-224]
+2025-11-05 20:39:15.707678-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Biografia') [42102-224]
+2025-11-05 20:40:44.401423-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Ficção Científica') [42102-224]
+2025-11-05 20:40:44.414495-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Fantasia') [42102-224]
+2025-11-05 20:40:44.417195-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Romance') [42102-224]
+2025-11-05 20:40:44.419775-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('História') [42102-224]
+2025-11-05 20:40:44.421685-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Biografia') [42102-224]
+2025-11-05 20:40:45.115427-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Ficção Científica') [42102-224]
+2025-11-05 20:40:45.118144-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Fantasia') [42102-224]
+2025-11-05 20:40:45.119612-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Romance') [42102-224]
+2025-11-05 20:40:45.120801-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('História') [42102-224]
+2025-11-05 20:40:45.122204-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Biografia') [42102-224]
+2025-11-05 20:40:45.262405-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Ficção Científica') [42102-224]
+2025-11-05 20:40:45.264549-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Fantasia') [42102-224]
+2025-11-05 20:40:45.266471-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Romance') [42102-224]
+2025-11-05 20:40:45.268703-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('História') [42102-224]
+2025-11-05 20:40:45.270229-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Biografia') [42102-224]
+2025-11-05 20:40:45.440382-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Ficção Científica') [42102-224]
+2025-11-05 20:40:45.442477-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Fantasia') [42102-224]
+2025-11-05 20:40:45.444288-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Romance') [42102-224]
+2025-11-05 20:40:45.446104-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('História') [42102-224]
+2025-11-05 20:40:45.448324-04:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CATEGORIA" not found; SQL statement:
+INSERT INTO categoria (nome) VALUES ('Biografia') [42102-224]
